@@ -1,4 +1,4 @@
-// No.16 マルチスレッドの作成
+// 課題No.16 マルチスレッドの作成
 
 class HelloThread extends Thread {
     @Override

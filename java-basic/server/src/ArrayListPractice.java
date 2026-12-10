@@ -1,4 +1,4 @@
-// No.7 コレクション（ArrayList）の操作
+// 課題No.7 コレクション（ArrayList）の操作
 import java.util.ArrayList;
 
 public class ArrayListPractice {

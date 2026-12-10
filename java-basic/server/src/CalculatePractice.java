@@ -1,3 +1,4 @@
+// 課題No.1 オーバーロード
 public class CalculatePractice {
   public int calculate(int a) {
     return a * a;

@@ -1,4 +1,4 @@
-// No.20 ジェネリクスの利用
+// 課題No.20 ジェネリクスの利用
 class Box<T> { // T は汎用的な型パラメータ（Typeの略）
     private T value;
 

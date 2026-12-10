@@ -1,4 +1,4 @@
-// No.11 ストリームの使用
+// 課題No.11 ストリームの使用
 import java.util.Arrays;
 import java.util.List;
 import java.util.stream.Collectors;
@@ -13,7 +13,6 @@ public class StreamPractice {
                 .map(n -> n * 2)
                 .collect(Collectors.toList());
 
-        // 結果を出力
         System.out.println(doubledNumbers);
     }
 }

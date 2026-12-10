@@ -1,4 +1,4 @@
-// No.17 ファイル内の行数を数える
+// 課題No.17 ファイル内の行数を数える
 import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.IOException;

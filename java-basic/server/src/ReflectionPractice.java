@@ -1,4 +1,4 @@
-// No.19 リフレクションの使用
+// 課題No.19 リフレクションの使用
 import java.lang.reflect.*;
 
 class Person {

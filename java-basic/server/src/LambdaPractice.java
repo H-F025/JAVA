@@ -1,4 +1,4 @@
-// No.13 ラムダ式
+// 課題No.13 ラムダ式
 import java.util.function.BiFunction;
 
 public class LambdaPractice {

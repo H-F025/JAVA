@@ -1,4 +1,4 @@
-// No.12 ソート
+// 課題No.12 ソート
 import java.util.Arrays;
 
 public class SortPractice {

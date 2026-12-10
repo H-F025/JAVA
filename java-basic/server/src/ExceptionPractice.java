@@ -1,4 +1,4 @@
-// No.5 カスタム例外の作成
+// 課題No.5 カスタム例外の作成
 class InvalidAgeException extends Exception {
     public InvalidAgeException(String message) {
         super(message);
