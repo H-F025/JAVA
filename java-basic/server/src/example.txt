@@ -1,0 +1,5 @@
+Hello, Java!
+This is a file example.
+こんにちは！
+こんにちは！
+こんにちは！
